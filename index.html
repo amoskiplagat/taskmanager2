@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Modular Task Manager</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="dark">
+  <header>
+    <div class="logo-container">
+      <img src="https://cdn-icons-png.flaticon.com/512/889/889647.png" alt="Logo" class="logo" />
+      <h1>My Task Manager</h1>
+    </div>
+    <button id="darkModeToggle" class="dark-toggle">🌞</button>
+  </header>
+
+  <main>
+    <section class="task-input">
+      <input type="text" id="newTaskInput" placeholder="Add a new task..." />
+      <button id="addTaskBtn" class="add-btn">Add</button>
+    </section>
+    <p id="currentDate"></p>
+
+    <section class="filters">
+      <button data-filter="all" class="filter active">All</button>
+      <button data-filter="active" class="filter">Active</button>
+      <button data-filter="completed" class="filter">Completed</button>
+      <input type="text" id="searchInput" placeholder="Search tasks..." />
+      <span id="matchCount"></span>
+    </section>
+
+    <ul id="taskList"></ul>
+  </main>
+
+  <footer>
+    <p>© 2025 My Task Manager — Built with ❤️ by You</p>
+  </footer>
+
+  <script type="module" src="src/app.js"></script>
+</body>
+</html>
